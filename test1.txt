@@ -1,0 +1,10 @@
+ Volume in drive C is Windows-SSD
+ Volume Serial Number is 9A0F-368C
+
+ Directory of C:\Users\badig\OneDrive\Desktop\MyProject
+
+04/16/2026  01:03 AM    <DIR>          .
+04/16/2026  01:00 AM    <DIR>          ..
+04/16/2026  01:03 AM                 0 test1.txt
+               1 File(s)              0 bytes
+               2 Dir(s)  56,947,314,688 bytes free
